@@ -1,6 +1,11 @@
 # NATIVE-CORE: INT4 decode kernel benchmarks
 
 NATIVE-CORE is a closed-source CUDA kernel for W4A16 (INT4 weights, FP16 activations) LLM decode at batch size 1 to 4. This repository holds the benchmark method and results. The kernel source is not included.
+**Send me your layer shapes and GPU. I will run the same benchmark on them and send you a tokens/$ report within 48 hours. Free.**
+
+Contact: nativecore.aditya@gmail.com
+
+Tested on: A100 and L4. H200 results are in progress.
 
 ## Kernel design (summary)
 - One warp per output row; 128-bit loads (32 INT4 weights each)
